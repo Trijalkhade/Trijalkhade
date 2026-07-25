@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Trijal Khade
 ### About me
-A Software Developer and Enthusiastic Learner.
+A Software Developer and Enthusiastic Learner from Pune, Mahrashtra.
 <br><br>
 
 ## 🌐 Socials:
