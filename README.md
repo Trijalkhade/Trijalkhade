@@ -42,9 +42,11 @@ A Software Developer and Enthusiastic Learner from Pune, Maharashtra.
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Trijalkhade&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![](https://streak-stats.demolab.com/?user=Trijalkhade&theme=dark&hide_border=false)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+--- 
 
 ## 🌐 Socials:
 <p align="left">
@@ -63,7 +65,7 @@ A Software Developer and Enthusiastic Learner from Pune, Maharashtra.
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=Trijalkhade&icon=5&color=A855F7)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Trijalkhade&icon=5&color=A855F7)]
 
 ## 💰 You can help me by Donating
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/trijalkhade)
