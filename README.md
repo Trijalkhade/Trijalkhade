@@ -42,9 +42,7 @@ A Software Developer and Enthusiastic Learner from Pune, Maharashtra.
 
 ## 📊 GitHub Stats:
 
-![](https://streak-stats.demolab.com/?user=Trijalkhade&theme=dark&hide_border=false)
-![](https://github-readme-stats.shion.dev/api?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<table> <tr> <td><img src="https://github-readme-stats.shion.dev/api?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false" /></td> <td><img src="https://streak-stats.demolab.com/?user=Trijalkhade&theme=dark&hide_border=false" /></td> <td><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Trijalkhade&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" /></td> </tr> </table>
 
 --- 
 
