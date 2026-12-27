@@ -80,8 +80,8 @@
 <img src="https://github-readme-stats.shion.dev/api?username=Trijalkhade&bg_color=FFFFFF&title_color=6D28D9&text_color=1F2328&icon_color=0F766E&border_color=D0D7DE" alt="GitHub stats" />
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Trijalkhade&background=0D1117&border=30363D&stroke=30363D&ring=A78BFA&fire=2DD4BF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=C9D1D9" />
-<img src="https://streak-stats.demolab.com/?user=Trijalkhade&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=6D28D9&fire=0F766E&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=6D28D9&sideLabels=1F2328&dates=1F2328" alt="Streak stats" />
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=Trijalkhade&background=0D1117&border=30363D&stroke=30363D&ring=A78BFA&fire=2DD4BF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=C9D1D9" />
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Trijalkhade&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=6D28D9&fire=0F766E&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=6D28D9&sideLabels=1F2328&dates=1F2328" alt="Streak stats" />
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Trijalkhade&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D&layout=compact" />
