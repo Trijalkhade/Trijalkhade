@@ -1,59 +1,40 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A855F7&height=180&text=Hi%20👋,%20I'm%20Trijal%20Khade&fontColor=FFFFFF&fontSize=40&fontAlignY=35&animation=fadeIn" width="100%" alt="Hi, I'm Trijal Khade" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A855F7&height=180&text=Hi,%20I'm%20Trijal%20Khade&fontColor=FFFFFF&fontSize=40&fontAlignY=35&animation=fadeIn" width="100%" alt="Hi, I'm Trijal Khade" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=AI+%2F+LLM+Engineer;Building+Agents+with+MCP;Software+Developer;Competitive+Programmer+(C%2B%2B)" alt="AI / LLM Engineer, building agents with MCP, software developer, competitive programmer" />
 
 <p><b>Computer Engineering student from Pune, building AI agents and small language models.</b></p>
 
-<a href="#-experience">Experience</a> · <a href="#-featured-projects">Projects</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-github-stats">Stats</a> · <a href="#-connect">Connect</a>
+<a href="#experience">Experience</a> · <a href="#featured-projects">Projects</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#github-stats">Stats</a> · <a href="#connect">Connect</a>
 
 </div>
 
 ---
 
-## 💼 Experience
+## Experience
 
-**AI Software Engineering Intern** @ SSK Innovations · MCP agent on a local 4-bit LLM for product configuration · **1.5 → 4.3 tokens/s**
-
-**Data Science Intern** @ 1stop.ai · EDA and classification models · **98% spam-detection accuracy**
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">🐍 Python Coder</h3>
-<p align="center">~123M-parameter code model, pretrained from scratch.<br><b>13.41%</b> HumanEval · <b>8%</b> MBPP (pass@1)</p>
-<p align="center"><code>PyTorch</code> <code>Hugging Face</code> <code>Speculative decoding</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">📚 <a href="https://github.com/Trijalkhade/OurGuided">OurGuided</a></h3>
-<p align="center">Social learning platform, built by a 5-member team I led.<br>Load-tested to <b>12,000</b> concurrent users</p>
-<p align="center"><code>Socket.io</code> <code>JWT</code> <code>Nginx</code> <code>PM2</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">🧠 <a href="https://github.com/Trijalkhade/Linear-Regression-Model">MLP from Scratch</a></h3>
-<p align="center">Neural network training mechanics built from first principles, with a custom decay function.</p>
-<p align="center"><code>CuPy</code> <code>Deep Learning</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">🌳 Decision Tree from Scratch</h3>
-<p align="center">A decision tree built from first principles to understand how splits are learned.</p>
-<p align="center"><code>Python</code> <code>Machine Learning</code></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/ssk.gif" width="100%" alt="AI Software Engineering Intern at SSK Innovations, Ratnagiri (hybrid). MCP agent on a local 4-bit LLM for product configuration. Generation speed raised from 1.5 to 4.3 tokens per second." />
+<img src="assets/1stop.png" width="100%" alt="Data Science Intern at 1stop.ai, March to April 2025. EDA and classification models, 98% spam-detection accuracy." />
+</p>
 
 ---
 
-## 💻 Tech Stack
+## Featured Projects
 
-<h3 align="center">🤖 LLMs &amp; Agents</h3>
+<p align="center">
+<img src="assets/python-coder.png" width="49%" alt="Python Coder: ~123M-parameter code model pretrained from scratch. HumanEval 13.41%, MBPP 8% (pass@1)." />
+<a href="https://github.com/Trijalkhade/OurGuided"><img src="assets/ourguided.png" width="49%" alt="OurGuided: social learning platform, 5-member team lead, load-tested to 12,000 concurrent users." /></a>
+<a href="https://github.com/Trijalkhade/Linear-Regression-Model"><img src="assets/mlp.png" width="49%" alt="MLP from Scratch, built from first principles in CuPy with a custom decay function." /></a>
+<img src="assets/decision-tree.png" width="49%" alt="Decision Tree built from first principles." />
+</p>
+
+---
+
+## Tech Stack
+
+<h3 align="center">LLMs &amp; Agents</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
@@ -75,7 +56,7 @@
 <img src="https://img.shields.io/badge/Quantisation-4C1D95?style=for-the-badge" alt="Quantisation" />
 </p>
 
-<h3 align="center">🧠 AI / ML &amp; Data</h3>
+<h3 align="center">AI / ML &amp; Data</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
 <img src="https://img.shields.io/badge/TensorFlow-C2410C?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -105,7 +86,7 @@
 <img src="https://img.shields.io/badge/GPU%20Computing-334155?style=for-the-badge" alt="GPU Computing" />
 </p>
 
-<h3 align="center">🧑‍💻 Languages</h3>
+<h3 align="center">Languages</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -120,7 +101,7 @@
 <img src="https://img.shields.io/badge/Visual%20Basic%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Visual Basic .NET" />
 </p>
 
-<h3 align="center">🌐 Full Stack</h3>
+<h3 align="center">Full Stack</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -139,7 +120,7 @@
 <img src="https://img.shields.io/badge/Nodemon-323330?style=for-the-badge&logo=nodemon&logoColor=white" alt="Nodemon" />
 </p>
 
-<h3 align="center">🗄️ Databases &amp; Core CS</h3>
+<h3 align="center">Databases &amp; Core CS</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -160,7 +141,7 @@
 <img src="https://img.shields.io/badge/Operating%20Systems-334155?style=for-the-badge" alt="Operating Systems" />
 </p>
 
-<h3 align="center">☁️ Cloud &amp; DevOps</h3>
+<h3 align="center">Cloud &amp; DevOps</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
 <img src="https://img.shields.io/badge/EC2-92400E?style=for-the-badge" alt="EC2" />
@@ -188,7 +169,7 @@
 <img src="https://img.shields.io/badge/Prometheus-C2410C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
 </p>
 
-<h3 align="center">⚙️ Tools &amp; Platforms</h3>
+<h3 align="center">Tools &amp; Platforms</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/Git-C2410C?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -220,7 +201,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -241,7 +222,7 @@
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
 <p align="center">
 <img src="https://img.shields.io/badge/NeuroAuction%20Runner--up-6D28D9?style=for-the-badge" alt="NeuroAuction Runner-up" />
@@ -251,7 +232,7 @@
 </p>
 
 <details>
-<summary><b>🎓 Education, certifications and leadership</b></summary>
+<summary><b>Education, certifications and leadership</b></summary>
 
 - B.Tech, Computer Engineering, Pimpri Chinchwad College of Engineering (2024 – 2028, expected)
 - NPTEL Database Management Systems, IIT Kharagpur (2026)
@@ -264,7 +245,7 @@
 
 ---
 
-## 🤝 Connect
+## Connect
 
 <p align="center">
 <a href="https://linkedin.com/in/trijalkhade"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn" /></a>
@@ -277,7 +258,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Trijalkhade&color=A855F7" alt="Profile views" />
 
-<h3>💰 You can help me by Donating</h3>
+<h3>You can help me by Donating</h3>
 
 <a href="https://paypal.me/trijalkhade"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" /></a>
 
